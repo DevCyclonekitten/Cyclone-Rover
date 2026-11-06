@@ -1,0 +1,38 @@
+Holybro SiK Telemetry Radio V3 (915MHz or 433MHz) or an ExpressLRS USB TX Module
+
+Raspberry Pi Zero 2 W or Raspberry Pi 4 (Minimal Setup)
+
+915MHz/433MHz Dipole "Rubber Duck" or Small Patch Antenna
+
+5V 3A USB-C Power Bank or USB Wall Adapter
+
+
+
+Groundstation:
+- Connects over 915MHz, and 433 MHz to the rover,
+- Raspberry pi then connects that between the PC and RF data over TCP/UDP port on local wifi/ethernet.
+- Simply powered.
+
+
+Hardware:
+- Some Radio tranciever, Antennas for both frequencies
+- Raspberry PiZ 2W, or Pi3/4
+- PSU
+- Plastic housing / mounting
+
+
+
+
+Radio Transcievers
+- $8 https://core-electronics.com.au/rfm69hcw-915mhz-transceiver-module.html 915MHz
+- $8 https://core-electronics.com.au/rfm69hcw-433mhz-transceiver-hoperf.html 433MHz
+
+- $9 https://core-electronics.com.au/2-6dbi-lora-antenna-sma-male-915mhz-195mm.html 915MHz
+- $33 https://core-electronics.com.au/sparkfun-antenna-sma-2dbi-433mhz.html $433
+
+
+Notes from Research:
+- Keep dstance far apart, over 1m for good enough
+- Keep them at different angles, vertically and horizontally
+- SAW/Bandpass Filtering can add extra distance
+- Out of band rejection is pretty cool and free.

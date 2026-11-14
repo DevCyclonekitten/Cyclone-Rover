@@ -1,0 +1,366 @@
+(footprint "HMMD mmWave Module Board"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "G***"
+		(at 34.530658 -25.112467 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6b89d65a-ba91-41d0-af4d-21587458fb54")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Value" "LOGO"
+		(at 0.75 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cb79ca9b-0887-4bbe-93b5-6fec6f1c3a36")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "863cb34e-3b43-4219-9842-d7356d0c361f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81120ce4-c667-41f5-9444-a87029b7331b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -9.49001 -10.582494)
+		(end 10.00999 9.417506)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1775cafb-5ce0-4191-8b64-a684885dc179")
+	)
+	(fp_rect
+		(start -9.09001 2.817506)
+		(end -6.99001 5.117506)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "82f991a8-2ee2-43d0-b65d-cd03fa9074f7")
+	)
+	(fp_rect
+		(start -8.441469 -0.084595)
+		(end -5.39001 2.817506)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e0ac5b17-0fd3-42b9-abf2-94e50f17c4c7")
+	)
+	(fp_rect
+		(start -7.514462 -8.528174)
+		(end -1.535265 -5.978904)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "387a14c3-9f2e-43cb-953e-f4b3f0f61a70")
+	)
+	(fp_rect
+		(start -7.29001 7.517506)
+		(end -4.89001 8.617506)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1de7561c-40b5-4256-8511-8920a82321c8")
+	)
+	(fp_rect
+		(start -4.89001 7.417506)
+		(end -2.49001 8.717506)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a59d98b5-3233-410b-8b09-2edcb110b587")
+	)
+	(fp_rect
+		(start -3.89001 4.617506)
+		(end -1.49001 7.117506)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "358ee22a-8bb2-4c0b-a81b-47efa1756074")
+	)
+	(fp_rect
+		(start -1.99001 -1.938218)
+		(end 2.19001 2.538218)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d1f1c13b-9f0c-48b3-9380-d12527facf18")
+	)
+	(fp_rect
+		(start 1.50999 -6.582494)
+		(end 3.70999 -2.982494)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c8eeb523-dba9-43b9-a856-83db5f26ccb9")
+	)
+	(fp_rect
+		(start 1.60999 -5.382494)
+		(end 3.60999 -4.282494)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "704c4d54-2f0c-45b1-bfeb-e876b027f290")
+	)
+	(fp_rect
+		(start 1.801961 4.68168)
+		(end 8.105611 7.23095)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "114cba20-3edf-48ae-ae0b-b7d8e73255c7")
+	)
+	(fp_text user "mmWave HMMD"
+		(at -5.39001 -1.938218 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1a323135-7c89-484d-b3e8-148dd9f3fa99")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "KEEP OUT"
+		(at -8.69001 -8.782494 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "6d355042-445c-411d-a460-1257fb16c849")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "ANTENNA"
+		(at -8.69001 -4.482494 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "f1161a36-9dc9-4429-a7a2-cf3541945d06")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "KEEP OUT"
+		(at 1.90999 4.917506 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "0a1a8ac5-c49a-4e89-8dfb-3c8f99e7475e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "ANTENNA"
+		(at 2.10999 8.917506 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "b5617b05-e84c-4950-9c62-86f7edb76aa5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 8.80999 1.017506 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39eab169-b889-40f4-a624-20620c7a0edd")
+	)
+	(pad "2" thru_hole circle
+		(at 8.80999 -1.522494 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "713e1658-4b2d-4df3-9fea-e273be87a17b")
+	)
+	(pad "3" thru_hole circle
+		(at 8.80999 -4.062494 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fac91c53-5bd8-44b2-94ae-f23f3f25e694")
+	)
+	(pad "4" thru_hole circle
+		(at 8.80999 -6.602494 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "51892457-b6cb-4f35-82b1-41ba1745971f")
+	)
+	(pad "5" thru_hole circle
+		(at 8.80999 -9.142494 180)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7a1f4554-2d25-4cd5-8912-fe18d495eff9")
+	)
+	(zone
+		(layers "F.Cu" "B.Cu")
+		(uuid "ab37299c-67f9-4fde-8f46-6f4490a0898e")
+		(name "Antenna")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -9.49001 -4.082494) (xy -9.350664 -3.943148) (xy -0.99001 -3.943148) (xy -0.719567 -4.213591)
+				(xy -0.719567 -10.082494) (xy -1.219567 -10.582494) (xy -9.49001 -10.582494)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "B.Cu")
+		(uuid "115ea9e6-7b68-488d-86c4-7db09f3827ed")
+		(name "Antenna")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0.855848 9.339482) (xy 0.995194 9.478828) (xy 9.355848 9.478828) (xy 9.626291 9.208385) (xy 9.626291 3.339482)
+				(xy 9.126291 2.839482) (xy 0.855848 2.839482)
+			)
+		)
+	)
+	(group ""
+		(uuid "39bb2d4d-1cc2-4406-9f55-4df8a18012ec")
+		(members "0a1a8ac5-c49a-4e89-8dfb-3c8f99e7475e" "114cba20-3edf-48ae-ae0b-b7d8e73255c7"
+			"115ea9e6-7b68-488d-86c4-7db09f3827ed" "1775cafb-5ce0-4191-8b64-a684885dc179"
+			"1a323135-7c89-484d-b3e8-148dd9f3fa99" "1de7561c-40b5-4256-8511-8920a82321c8"
+			"358ee22a-8bb2-4c0b-a81b-47efa1756074" "387a14c3-9f2e-43cb-953e-f4b3f0f61a70"
+			"6d355042-445c-411d-a460-1257fb16c849" "704c4d54-2f0c-45b1-bfeb-e876b027f290"
+			"82f991a8-2ee2-43d0-b65d-cd03fa9074f7" "a59d98b5-3233-410b-8b09-2edcb110b587"
+			"ab37299c-67f9-4fde-8f46-6f4490a0898e" "b5617b05-e84c-4950-9c62-86f7edb76aa5"
+			"c8eeb523-dba9-43b9-a856-83db5f26ccb9" "d0f2c4bd-8547-4421-b49e-8ffe2750e3ad"
+			"d1f1c13b-9f0c-48b3-9380-d12527facf18" "e0ac5b17-0fd3-42b9-abf2-94e50f17c4c7"
+			"f1161a36-9dc9-4429-a7a2-cf3541945d06"
+		)
+	)
+	(group ""
+		(uuid "d0f2c4bd-8547-4421-b49e-8ffe2750e3ad")
+		(members "39eab169-b889-40f4-a624-20620c7a0edd" "51892457-b6cb-4f35-82b1-41ba1745971f"
+			"713e1658-4b2d-4df3-9fea-e273be87a17b" "7a1f4554-2d25-4cd5-8912-fe18d495eff9"
+			"fac91c53-5bd8-44b2-94ae-f23f3f25e694"
+		)
+	)
+	(embedded_fonts no)
+)

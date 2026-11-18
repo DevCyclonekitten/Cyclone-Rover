@@ -306,8 +306,8 @@
 		)
 		(symbol "Laser_Distance_Module_1_1"
 			(rectangle
-				(start 11.43 25.4)
-				(end 30.48 10.16)
+				(start -7.62 6.35)
+				(end 11.43 -8.89)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -317,8 +317,8 @@
 				)
 			)
 			(rectangle
-				(start 11.43 24.257)
-				(end 12.7 24.003)
+				(start -7.62 5.207)
+				(end -6.35 4.953)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -328,8 +328,8 @@
 				)
 			)
 			(rectangle
-				(start 11.43 21.717)
-				(end 12.7 21.463)
+				(start -7.62 2.667)
+				(end -6.35 2.413)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -339,8 +339,8 @@
 				)
 			)
 			(rectangle
-				(start 11.43 19.177)
-				(end 12.7 18.923)
+				(start -7.62 0.127)
+				(end -6.35 -0.127)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -350,8 +350,8 @@
 				)
 			)
 			(rectangle
-				(start 11.43 16.637)
-				(end 12.7 16.383)
+				(start -7.62 -2.413)
+				(end -6.35 -2.667)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -361,8 +361,8 @@
 				)
 			)
 			(rectangle
-				(start 11.43 14.097)
-				(end 12.7 13.843)
+				(start -7.62 -4.953)
+				(end -6.35 -5.207)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -372,8 +372,8 @@
 				)
 			)
 			(rectangle
-				(start 11.43 11.557)
-				(end 12.7 11.303)
+				(start -7.62 -7.493)
+				(end -6.35 -7.747)
 				(stroke
 					(width 0.1524)
 					(type default)
@@ -383,7 +383,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 24.13 0)
+				(at -11.43 5.08 0)
 				(length 3.81)
 				(name "SHUT"
 					(effects
@@ -401,7 +401,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 21.59 0)
+				(at -11.43 2.54 0)
 				(length 3.81)
 				(name "INT"
 					(effects
@@ -419,7 +419,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 19.05 0)
+				(at -11.43 0 0)
 				(length 3.81)
 				(name "SCL"
 					(effects
@@ -437,7 +437,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 16.51 0)
+				(at -11.43 -2.54 0)
 				(length 3.81)
 				(name "SDA"
 					(effects
@@ -455,7 +455,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 13.97 0)
+				(at -11.43 -5.08 0)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -473,7 +473,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 11.43 0)
+				(at -11.43 -7.62 0)
 				(length 3.81)
 				(name "VIN"
 					(effects

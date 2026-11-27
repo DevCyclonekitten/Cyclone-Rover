@@ -13,9 +13,13 @@ public static class App {
     }
 */  
     private static RoverManager _Rover;
+    private static WindowManager _Windows;
     private static AppUtilities _Utils;
     private static ContextMenuManager _CONT;
 
+    public static WindowManager Windows{
+        get {if(_Windows == null) _Windows = GameObject.Find("WindowManager").GetComponent<WindowManager>();return _Windows;}
+    }
     public static RoverManager Rover{
         get {if(_Rover == null) _Rover = GameObject.Find("RoverManager").GetComponent<RoverManager>();return _Rover;}
     }

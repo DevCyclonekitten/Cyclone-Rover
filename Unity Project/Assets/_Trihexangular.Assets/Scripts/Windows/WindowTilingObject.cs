@@ -109,6 +109,7 @@ public class WindowTilingObject : MonoBehaviour
     }
 
     public void OpenWindow(Window w){
+        manager.lastClickedTiler=this;
         foreach(WindowButtonPair wbp in windowObjects){
             if(wbp.window.window==w){
                 wbp.window.Show();

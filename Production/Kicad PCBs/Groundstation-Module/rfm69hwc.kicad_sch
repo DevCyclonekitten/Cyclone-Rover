@@ -2056,7 +2056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 94.9452 63.5 0)
 			(hide yes)
 			(show_name no)

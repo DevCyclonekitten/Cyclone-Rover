@@ -64,7 +64,7 @@ public class WindowButtonDragger : MonoBehaviour, IBeginDragHandler, IDragHandle
             Vector2 p = tiler.tiler.position;
             Vector2 s = tiler.tiler.size;
 
-            Debug.Log("Checking values p"+ p.ToString()+" s"+s.ToString()+" w"+endPos.ToString());
+            //Debug.Log("Checking values p"+ p.ToString()+" s"+s.ToString()+" w"+endPos.ToString());
             if(p.x <= endPos.x && p.x+s.x >= endPos.x){
                 if(p.y <= endPos.y && p.y + s.y >= endPos.y){
                     //Debug.Log("Ps" + (p.y+s.y).ToString() +" e"+endPos.y.ToString());
@@ -88,7 +88,7 @@ public class WindowButtonDragger : MonoBehaviour, IBeginDragHandler, IDragHandle
         window.manager.DeleteWindow(currentParent.tiler,window.window);
         currentParent.RemoveWindow(window);
         currentParent.EnsureOneActiveWindow();
-        Destroy(window.windowRect.gameObject);
+        Destroy(window.gameObject);
         Destroy(gameObject);
         return;
     }

@@ -31,35 +31,37 @@ public class ContextMenuClick : MonoBehaviour, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData){
         if(clickMode==ContextMenuClickMode.RightClick && eventData.button == PointerEventData.InputButton.Right){
-            OnClickCreateContextMenu();
+            OnClickCreateContextMenu(eventData);
         }
         else if(clickMode==ContextMenuClickMode.LeftClick && eventData.button == PointerEventData.InputButton.Left){
-            OnClickCreateContextMenu();
+            OnClickCreateContextMenu(eventData);
         }
 
     }
 
-    public void OnClickCreateContextMenu(){
+    public void OnClickCreateContextMenu(PointerEventData eventData){
         if(overrideCustomContextMenuCreator){
-            App.ContextMenu.CreateCustomContextMenu(overridedContextMenu,eventData);
+            App.ContextMenu.CreateCustomContextMenu(overridedContextMenu,eventData.position);
         }
         else{
             App.ContextMenu.referenceDragger=referenceDragger;
-            App.ContextMenu.CreateContextMenu(type,eventData);
+
+
+            App.ContextMenu.CreateContextMenu(type,eventData.position);
         }
     }
+
     
 }   
 
+
+//////////// CONTEXT MENU DATA HOLDER ///////////////////
 public enum ContextMenuClickMode {
     RightClick,
     LeftClick,
     Custom
 }
 
-public enum ContextMenuType {
-    WindowBar
-}
 
 [System.Serializable]
 public class ContextMenu {
@@ -70,6 +72,6 @@ public class ContextMenu {
 public class ContextMenuItem {
     public string name;
     public bool isCategory;
-    public UnityEvent onClicked;
+    public UnityEvent onClicked = new UnityEvent();
     
 }

@@ -665,7 +665,7 @@
         "uuid": "087e99fb-96ec-4703-bc17-17550c3eebcd"
       }
     ],
-    "used_designators": "#PWR1-22,AE1-2,C1-4,D7-26,F1-4,J1,J11-18,Q1-20,R1-13,R15-42,U1-4",
+    "used_designators": "#PWR1-43,AE1-2,C1-12,D1-5,D7-26,F1-4,J1-5,J11-18,Q1-20,R1-42,SW1-4,U1-6",
     "variants": []
   },
   "sheets": [
@@ -700,6 +700,18 @@
     [
       "fd4dd0ae-274f-456a-96d5-7207f683f130",
       "ldrs"
+    ],
+    [
+      "bfb25f46-2103-4ebe-be45-f7bd13344f06",
+      "buttons"
+    ],
+    [
+      "1930f7c6-fd09-4ebd-b24d-6e50fa40b9fa",
+      "xiaorp2040"
+    ],
+    [
+      "ab596d3c-f7de-4885-b2a0-4b5f5e822197",
+      "rp02w"
     ]
   ],
   "text_variables": {},

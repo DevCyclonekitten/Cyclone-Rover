@@ -1,2 +1,11 @@
 Added context menu on right click, a few basic windows
 Added custom context menu, and some CTKMessagebox alike things
+
+Added a UIAspectRatioFitter, though this doesn't work if the tiler box is too vertically tall. 
+Added a RoverManager, RT Section. SO there can be upto like 1000000 differernt RT's
+
+
+Planning for some simple windows:
+- Movement (bearings, pos, vel, accel)
+- Motor Status (rpm, wattage), servo positions
+

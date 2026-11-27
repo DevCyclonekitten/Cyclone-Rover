@@ -23,6 +23,10 @@ public class WindowManager : MonoBehaviour
 
     [Header("References: ")]
     public Transform window;
+    public WindowTilingObject lastClickedTiler;
+
+    [Header("Window Prefabs: ")]
+    public GameObject[] windowPrefabs;
 
 
     void Start(){
@@ -38,11 +42,6 @@ public class WindowManager : MonoBehaviour
         }
     }
 
-    public void AddNewWindowToRandomTiler(){
-        layout.tilers[Random.Range(0,layout.tilers.Count)].windows.Add(new Window{windowName="New window"});
-        SaveLayout();
-        UpdateLayout();
-    }
     public void UpdateLayout(){
         GenerateLayout();
         foreach(WindowTilingObject wto in windowTilingObjects){
@@ -87,8 +86,7 @@ public class WindowManager : MonoBehaviour
 
     }
 
-    [Header("Window Prefabs: ")]
-    public GameObject[] windowPrefabs;
+
     public void ApplyWindowPrefab(WindowObject wO){
         if(wO.window.windowID<=0){
             wO.LoadPrefab(null);
@@ -111,7 +109,7 @@ public class WindowManager : MonoBehaviour
         if(File.Exists(layoutPath)){
             string fs = File.ReadAllText(layoutPath);
             layout = JsonUtility.FromJson<WindowLayout>(fs);
-            UnityEngine.Debug.Log("Loaded layout from json file");
+            //UnityEngine.Debug.Log("Loaded layout from json file");
 
         }
         else{SaveLayout();}
@@ -120,9 +118,35 @@ public class WindowManager : MonoBehaviour
         if(layout.readOnlyLayout) return;
         string json = JsonUtility.ToJson(layout, true);
         System.IO.File.WriteAllText(layoutPath, json);
-        UnityEngine.Debug.Log("Saved layout to json file");
+        //UnityEngine.Debug.Log("Saved layout to json file");
     }
 
+
+    //////////////////// HELPER FUNCTIONS ///////////////////////
+    public void CreateNewWindowFromID(int id){
+        UnityEngine.Debug.Log("[WINDOW] Creating window from id "+id);
+        Window w = new Window();
+        w.windowID = id;
+        AddNewWindow(w);
+    }
+    public void AddNewWindow(Window w){
+        if(lastClickedTiler==null){
+            WindowTiler t= layout.tilers[Random.Range(0,layout.tilers.Count)];
+            t.windows.Add(w);
+
+        }
+        else{
+            lastClickedTiler.tiler.windows.Add(w);
+        }
+        
+        SaveLayout();
+        UpdateLayout();
+    }
+    public void AddNewWindowToRandomTiler(){
+        layout.tilers[Random.Range(0,layout.tilers.Count)].windows.Add(new Window{windowName="New window"});
+        SaveLayout();
+        UpdateLayout();
+    }
 }
 
 [System.Serializable]
@@ -145,7 +169,7 @@ public class WindowTiler{
 
 [System.Serializable]
 public class Window{
-    public string windowName;
+    public string windowName = "New Window";
     private string GUID = System.Guid.NewGuid().ToString();
     public int windowID=-1;
 }

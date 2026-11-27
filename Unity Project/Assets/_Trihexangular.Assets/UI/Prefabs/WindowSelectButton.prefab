@@ -303,5 +303,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1d725487643e30fab4ea3a385ee0fe1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  type: 0
+  type: 5
+  clickMode: 0
+  overrideCustomContextMenuCreator: 0
+  overridedContextMenu:
+    items: []
   referenceDragger: {fileID: 5411056323955052546}

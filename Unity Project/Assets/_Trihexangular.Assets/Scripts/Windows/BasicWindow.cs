@@ -16,7 +16,7 @@ public class BasicWindow : MonoBehaviour
         Destroy(GetComponent<Image>());
         roverManager = App.Rover;
         
-        window.window.windowName = windowName;
+        if(window.window.windowName=="New Window") window.window.windowName = windowName;
 
         OnWindowAwake();
         window.UpdateWindow();

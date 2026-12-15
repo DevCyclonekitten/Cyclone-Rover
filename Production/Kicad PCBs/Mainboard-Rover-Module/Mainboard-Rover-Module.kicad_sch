@@ -1,0 +1,958 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6412f57f-2281-4833-9029-01440b0c2981")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 101.6 64.77) (xy 118.11 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03791d21-628a-4923-8151-dbd5603a9ac5")
+	)
+	(wire
+		(pts
+			(xy 101.6 41.91) (xy 118.11 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0451310c-1cd7-4465-8c61-df507d9006d6")
+	)
+	(wire
+		(pts
+			(xy 101.6 31.75) (xy 118.11 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22c4315e-953c-4e1c-b8b4-e7c57916e5a8")
+	)
+	(wire
+		(pts
+			(xy 101.6 34.29) (xy 118.11 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "325fa41c-45fc-4c58-8963-9eb4990c848b")
+	)
+	(wire
+		(pts
+			(xy 101.6 29.21) (xy 118.11 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32e608fc-18a7-4c78-aa1d-7b974a836221")
+	)
+	(wire
+		(pts
+			(xy 101.6 77.47) (xy 118.11 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33dbbe29-3851-4bcb-8699-de4f7f7292d2")
+	)
+	(wire
+		(pts
+			(xy 101.6 39.37) (xy 118.11 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78910ef1-7f56-4101-b373-0454fbfac97c")
+	)
+	(wire
+		(pts
+			(xy 101.6 46.99) (xy 118.11 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82a27626-c168-4c1b-9fee-13657e3ec730")
+	)
+	(wire
+		(pts
+			(xy 101.6 72.39) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d288085-7272-4cff-92b9-86a1ebfc8b07")
+	)
+	(wire
+		(pts
+			(xy 101.6 69.85) (xy 118.11 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6b1f16d-d24c-4d3f-847d-a9fe069949af")
+	)
+	(wire
+		(pts
+			(xy 101.6 67.31) (xy 118.11 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8856e2a-6223-40b5-9694-af23f2543132")
+	)
+	(wire
+		(pts
+			(xy 152.4 123.19) (xy 165.1 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ebf711-aa74-45bb-a480-c8daf4b3651a")
+	)
+	(wire
+		(pts
+			(xy 152.4 120.65) (xy 165.1 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac25fea3-2787-4bc7-9e2b-3ddd6103e2bc")
+	)
+	(wire
+		(pts
+			(xy 101.6 74.93) (xy 118.11 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2655df7-22c6-4ced-bc0b-5902902acf2d")
+	)
+	(wire
+		(pts
+			(xy 101.6 57.15) (xy 118.11 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c23f31f3-3214-42d6-b677-f28e38858ae1")
+	)
+	(wire
+		(pts
+			(xy 101.6 26.67) (xy 118.11 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c55d1ed6-8eec-4322-bd32-a44ad236e932")
+	)
+	(wire
+		(pts
+			(xy 101.6 44.45) (xy 118.11 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba80bdb-01d3-4782-a02d-771e1d67176d")
+	)
+	(wire
+		(pts
+			(xy 101.6 59.69) (xy 118.11 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd86da5b-77db-4ae7-8ba6-fa2b8772a55d")
+	)
+	(sheet
+		(at 165.1 93.98)
+		(size 24.13 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "298fd77e-9041-4b16-9cdd-7d1007111441")
+		(property "Sheetname" "front-servos"
+			(at 165.1 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "front-servos.kicad_sch"
+			(at 165.1 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 118.11 22.86)
+		(size 34.29 118.11)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d85c5c4-5d6f-4b69-8433-12ba6332e93c")
+		(property "Sheetname" "mcuppualu"
+			(at 118.11 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcuppualu.kicad_sch"
+			(at 118.11 141.5546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MC_SPI1_CS1" input
+			(at 118.11 92.71 180)
+			(uuid "166d6a78-1f9b-4aa5-a1d1-c845d10ac61e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI1_MISO" input
+			(at 118.11 95.25 180)
+			(uuid "03ce7b34-ea2e-419b-9f3c-c733fb4b6a8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI1_MOSI" input
+			(at 118.11 97.79 180)
+			(uuid "6cb01557-8f61-4673-a74b-d1f778df6e63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI1_SCK" input
+			(at 118.11 100.33 180)
+			(uuid "47200b55-46d5-4be9-ba62-ac7efcd6c00a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_UART0_TX" input
+			(at 118.11 34.29 180)
+			(uuid "39d68bfa-cc64-491e-82eb-0e97f678537b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_UART1_RX" input
+			(at 118.11 57.15 180)
+			(uuid "0210857f-8acd-44b9-9655-532a86a4fc00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_UART1_TX" input
+			(at 118.11 59.69 180)
+			(uuid "ed47a1a3-7df1-4b5b-94e9-334917c06e63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO2" input
+			(at 118.11 26.67 180)
+			(uuid "e940a527-a61f-4d2c-9732-987c9bde051a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO3" input
+			(at 118.11 29.21 180)
+			(uuid "ba32ea73-fc28-4c11-bf73-62a45bb3a35c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_UART0_RX" input
+			(at 118.11 31.75 180)
+			(uuid "3bf1d9c2-4592-49db-a7ea-4c03591c1607")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO8" input
+			(at 118.11 39.37 180)
+			(uuid "69b71480-4381-43a7-885d-96cb61196858")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO9" input
+			(at 118.11 41.91 180)
+			(uuid "2561cd93-4641-4e57-ab1b-bc8cf4be24fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_I2C1_SCL" input
+			(at 118.11 44.45 180)
+			(uuid "24f39de3-ca70-4571-aa4b-ba34e7309cb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_I2C1_SDA" input
+			(at 118.11 46.99 180)
+			(uuid "eec850b5-6ff7-4a61-958d-1a334c6a9474")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO14" input
+			(at 118.11 64.77 180)
+			(uuid "71659cea-c2cb-47f7-8345-c28dc8d83788")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO15" input
+			(at 118.11 67.31 180)
+			(uuid "6b1aede4-d890-40f1-a5eb-fc0d360a2f3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO16" input
+			(at 118.11 69.85 180)
+			(uuid "33a8a4bf-e5e0-4cc0-aae8-710b29d68e7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_GPIO17" input
+			(at 118.11 72.39 180)
+			(uuid "b2f7c96f-9385-4bbf-ab33-9dfed1850d83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI0_CS1" input
+			(at 118.11 106.68 180)
+			(uuid "ba547f08-8828-442e-af25-29674d4cac79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI0_MISO" input
+			(at 118.11 109.22 180)
+			(uuid "0a680486-d8f2-482f-a847-715e76869271")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI0_MOSI" input
+			(at 118.11 110.49 180)
+			(uuid "6dc6ed62-8610-4971-a376-e73f6891bb68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MC_SPI0_SCK" input
+			(at 118.11 114.3 180)
+			(uuid "391ce5e2-3bb3-4765-bcd9-2c0d18784876")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 83.82 124.46)
+		(size 17.78 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "64ed07ee-16b4-4a86-b491-4c8f99b35ce0")
+		(property "Sheetname" "power"
+			(at 83.82 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 83.82 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 83.82 22.86)
+		(size 17.78 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b0515621-f14e-4077-b747-5d8bbb8dbe82")
+		(property "Sheetname" "cameras"
+			(at 83.82 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cameras.kicad_sch"
+			(at 83.82 84.4046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART0_SEL1" input
+			(at 101.6 26.67 0)
+			(uuid "35a2da4d-d0d1-45b4-a081-bce88c48cf56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART0_RX" input
+			(at 101.6 34.29 0)
+			(uuid "fae24c32-5c09-4b86-bab6-374cc83544e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART0_SEL2" input
+			(at 101.6 29.21 0)
+			(uuid "8d69130c-1214-4361-b6da-43ba69b17f5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART0_TX" input
+			(at 101.6 31.75 0)
+			(uuid "b4595209-43f0-4993-9d14-2ab61298fd53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FCAM_USB_D+" input
+			(at 101.6 52.07 0)
+			(uuid "a85b1bce-a929-4a66-9e51-519d8734d77c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FCAM_USB_D-" input
+			(at 101.6 54.61 0)
+			(uuid "8123656b-b7d2-4f8c-87d3-b7a908c960bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIDAR_RX" input
+			(at 101.6 59.69 0)
+			(uuid "c0d407e7-e323-4d47-b03b-15191ee0feb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIDAR_TX" input
+			(at 101.6 57.15 0)
+			(uuid "ff96d82a-42d0-477e-913a-06c054420f28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SEL1" input
+			(at 101.6 39.37 0)
+			(uuid "c5a9467e-7ae2-4978-aa84-94fd44dc1b56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SEL2" input
+			(at 101.6 41.91 0)
+			(uuid "6c1ce9c6-3ffa-43ad-89e3-ef550c99bd7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C0_SCL" input
+			(at 101.6 44.45 0)
+			(uuid "c5f440c5-0793-48f0-909f-d027695dd6c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISC0_SDA" input
+			(at 101.6 46.99 0)
+			(uuid "0d40e6f0-874d-450e-9bb2-d67af37a811f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIST_INT3" input
+			(at 101.6 69.85 0)
+			(uuid "9f5c1c75-03a3-49b3-b9e3-9c83fed641ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIST_SHUT3" input
+			(at 101.6 77.47 0)
+			(uuid "a7dd1491-4a48-4c20-92d0-54a17ba8e096")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIST_SHUT2" input
+			(at 101.6 74.93 0)
+			(uuid "1175e8c7-3237-4b2b-b47f-839ec27177b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIST_INT2" input
+			(at 101.6 67.31 0)
+			(uuid "8c4adada-128e-4735-b36d-fd8f3b9696ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIST_INT1" input
+			(at 101.6 64.77 0)
+			(uuid "cf1f5087-5c18-4850-8847-f13eee4701ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIST_SHUT1" input
+			(at 101.6 72.39 0)
+			(uuid "fe484704-7649-4161-bc5f-cb567e080999")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 83.82 90.17)
+		(size 17.78 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b10b404d-1787-4e0e-bf39-3db22320e79b")
+		(property "Sheetname" "attachments"
+			(at 83.82 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "attachments.kicad_sch"
+			(at 83.82 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 83.82 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 22.86)
+		(size 24.13 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c5e2c5d7-dcc2-4342-ae67-b0b7b82247f8")
+		(property "Sheetname" "radio-comms"
+			(at 160.02 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 160.02 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 160.02 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 118.11)
+		(size 24.13 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ed0d6905-d9e3-4455-b591-0602e649cf10")
+		(property "Sheetname" "front-lights"
+			(at 165.1 117.3984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "front-lights.kicad_sch"
+			(at 165.1 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED_IR_PWM" input
+			(at 165.1 120.65 180)
+			(uuid "f7ce4868-c528-43ab-ac61-eb7dc0437278")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_PWM" input
+			(at 165.1 123.19 180)
+			(uuid "abba43a2-1f93-4b9a-bb39-ac77d8b2d345")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

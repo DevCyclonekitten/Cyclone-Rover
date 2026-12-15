@@ -1888,7 +1888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_901-143_Horizontal"
 			(at 147.32 67.31 0)
 			(hide yes)
 			(show_name no)

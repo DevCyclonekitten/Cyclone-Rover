@@ -1,0 +1,111 @@
+(footprint "Switch-Plugin 7mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8f684d7f-acd5-4264-a5a5-86ec6f4ba678")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Switch-Plugin 7mm"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "00d15a74-023e-44e4-b862-5070ee8a6d43")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e656b9d0-6c85-4290-be7d-1c7d823d1eb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18ae82d1-b47e-4b6f-acf5-79c8e9437bf4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -0.13 -0.152991)
+		(end -4.96 -0.322991)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f3337f75-d372-47d3-9975-3af3ab4d0712")
+	)
+	(fp_circle
+		(center -0.220354 -0.152991)
+		(end 5.779646 -0.152991)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Margin")
+		(uuid "d946a2e0-d649-478d-8dfe-746c91cd415a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6f70ca0b-8c76-4cd8-9515-9774a2b4af9b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.768121 -0.462991)
+		(size 2 5)
+		(drill oval 1.2 4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "288f23f8-8c31-4f20-a313-05a636c3464f")
+	)
+	(pad "2" thru_hole roundrect
+		(at 2.45 -0.412616)
+		(size 2 5)
+		(drill oval 1.2 4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "8277a2fd-653f-4459-861f-59c5242f8bb2")
+	)
+	(embedded_fonts no)
+)

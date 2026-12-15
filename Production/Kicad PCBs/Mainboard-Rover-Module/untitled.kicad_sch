@@ -1,0 +1,352 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9e2ca7a0-f3c2-435d-8147-accdc1e34508")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "RFM_433FIFO"
+		(shape input)
+		(at 105.41 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "223e31ef-6ee9-4ab5-816d-9568303629b2")
+	)
+	(hierarchical_label "RFM_MOSI"
+		(shape input)
+		(at 105.41 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4044fe9c-c2a3-451d-bd89-7582fc89acf5")
+	)
+	(hierarchical_label "RFM_915CS"
+		(shape input)
+		(at 105.41 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4915ec57-88a0-45e7-9415-f0ed7fd30679")
+	)
+	(hierarchical_label "RFM_SCK"
+		(shape input)
+		(at 105.41 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "531b0f65-888b-426b-a078-a45dfbec2cd2")
+	)
+	(hierarchical_label "RFM_MISO"
+		(shape input)
+		(at 105.41 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c726172-d3fe-41b4-8c3b-9a4aa62eb82c")
+	)
+	(hierarchical_label "RFM_MISO"
+		(shape input)
+		(at 105.41 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f9d4f51-14b2-489f-8961-553c596631fc")
+	)
+	(hierarchical_label "RFM_MOSI"
+		(shape input)
+		(at 105.41 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96410fcb-b593-48c0-ab41-2eebf7d900a3")
+	)
+	(hierarchical_label "RFM_433INT"
+		(shape input)
+		(at 105.41 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b2c46885-b52a-4cc4-8bb4-c9cee68fd48f")
+	)
+	(hierarchical_label "RFM_433CS"
+		(shape input)
+		(at 105.41 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c653969c-eebb-4b9a-a38e-66807244b9d3")
+	)
+	(hierarchical_label "RFM_SCK"
+		(shape input)
+		(at 105.41 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb911d13-1dde-4e37-a514-0fe6cfe2c234")
+	)
+	(hierarchical_label "RFM_915FIFO"
+		(shape input)
+		(at 105.41 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d0218782-b323-4e73-98b4-9fe51f49c877")
+	)
+	(hierarchical_label "RFM_915INT"
+		(shape input)
+		(at 105.41 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1bd011f-2412-4aee-8026-c53f7fe9dabb")
+	)
+	(sheet
+		(at 105.41 93.98)
+		(size 17.78 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4c7bc4c1-f432-4b22-a4f7-061e9163a702")
+		(property "Sheetname" "rfm69hwc1"
+			(at 105.41 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rfm69hwc.kicad_sch"
+			(at 105.41 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CS" input
+			(at 105.41 96.52 180)
+			(uuid "bf62e849-6f8a-4093-844a-02feab2ce114")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FIFO" input
+			(at 105.41 109.22 180)
+			(uuid "0cae7966-59bc-47f5-bc71-b9cfaba734b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT" input
+			(at 105.41 111.76 180)
+			(uuid "e2668f6d-ae37-4dcf-9b7e-cc88cadda368")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO" input
+			(at 105.41 100.33 180)
+			(uuid "14694116-dce7-4c58-a72f-fb6855fbef31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI" input
+			(at 105.41 102.87 180)
+			(uuid "8ecf36d6-18af-465d-9aec-542e3448ff7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" input
+			(at 105.41 105.41 180)
+			(uuid "d34fd0a4-0e2e-4d2c-94b4-cf74e1a60531")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981/c5e2c5d7-dcc2-4342-ae67-b0b7b82247f8"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 67.31)
+		(size 17.78 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "77027b5f-87b2-4542-9826-d6ac10f6ce02")
+		(property "Sheetname" "rfm69hwc"
+			(at 105.41 66.5984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rfm69hwc.kicad_sch"
+			(at 105.41 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CS" input
+			(at 105.41 69.85 180)
+			(uuid "2ccb02ab-1ce7-4b8c-af21-cc2f05c4a663")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FIFO" input
+			(at 105.41 82.55 180)
+			(uuid "34fb3e21-963b-4e55-8083-b080c52b35c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT" input
+			(at 105.41 85.09 180)
+			(uuid "9c4813a6-6f39-4dda-bf1f-6402d504185f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO" input
+			(at 105.41 73.66 180)
+			(uuid "c900271b-bdeb-49a2-883b-26a69615ba8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI" input
+			(at 105.41 76.2 180)
+			(uuid "ff816529-03e8-404f-83c1-80f04bd8a628")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" input
+			(at 105.41 78.74 180)
+			(uuid "5ada6882-53bf-4b5d-b91e-98cb1eaa3b32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Mainboard-Rover-Module"
+				(path "/6412f57f-2281-4833-9029-01440b0c2981/c5e2c5d7-dcc2-4342-ae67-b0b7b82247f8"
+					(page "4")
+				)
+			)
+		)
+	)
+)

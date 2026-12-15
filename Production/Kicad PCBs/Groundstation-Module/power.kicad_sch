@@ -1260,22 +1260,10 @@
 		(uuid "23093d36-5e0c-4625-a9f7-98dcd91f4ba1")
 	)
 	(junction
-		(at 27.94 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "24de15ab-ad8c-4399-92fd-b16c0a75c43e")
-	)
-	(junction
 		(at 109.22 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41cb1387-6855-44b4-bdf7-6b72cebe90ba")
-	)
-	(junction
-		(at 27.94 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "460b9c15-7b33-4306-85c9-13a8d2f0f2a7")
 	)
 	(junction
 		(at 109.22 85.09)
@@ -1387,6 +1375,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 66.04) (xy 83.82 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ffee1d1-6edd-4bd7-a94e-4b8f05989212")
+	)
+	(wire
+		(pts
 			(xy 82.55 86.36) (xy 120.65 86.36)
 		)
 		(stroke
@@ -1407,7 +1405,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 73.66) (xy 120.65 73.66)
+			(xy 21.59 73.66) (xy 120.65 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1427,16 +1425,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 66.04) (xy 83.82 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "775099e3-6f17-41b6-afb2-c30fad6b0544")
-	)
-	(wire
-		(pts
 			(xy 95.25 92.71) (xy 99.06 92.71)
 		)
 		(stroke
@@ -1447,7 +1435,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 66.04) (xy 27.94 66.04)
+			(xy 20.32 66.04) (xy 24.13 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1484,16 +1472,6 @@
 			(type default)
 		)
 		(uuid "bb448d35-1034-449e-9bad-319d25a2e360")
-	)
-	(wire
-		(pts
-			(xy 21.59 73.66) (xy 27.94 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0ec3234-5ae7-49a6-bb42-ee9e48ac8073")
 	)
 	(wire
 		(pts
@@ -1534,6 +1512,46 @@
 			(type default)
 		)
 		(uuid "e761c56a-c271-480d-8b4d-efae669ad777")
+	)
+	(label "SOLAR_V+"
+		(at 85.09 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41a1ae88-7c10-49f0-9aab-2a03de6c24b4")
+	)
+	(label "SOLAR_V-"
+		(at 85.09 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f4ed2ef-d33a-4db1-bab3-b85445299905")
+	)
+	(label "BAT_V+"
+		(at 85.09 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfd71424-3bd7-42c0-ae66-e7d53d5dddcf")
+	)
+	(label "BAT_V-"
+		(at 85.09 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4116b75-04f2-439b-b201-17cb1f7f590c")
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
@@ -2174,11 +2192,11 @@
 		(at 95.25 88.9 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "309707b7-b948-4c1b-bd30-ed0cfb1b3af5")
 		(property "Reference" "C6"
 			(at 93.472 96.774 0)
@@ -2251,6 +2269,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 27.94 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7bb213ea-793a-436a-b79f-33d384f2742c")
+		(property "Reference" "F1"
+			(at 27.94 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.5A Fuse"
+			(at 27.94 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Bel_FC-203-22_Lateral_P17.80x5.00mm_D1.17mm_Horizontal"
+			(at 27.94 67.818 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 27.94 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cd4d1b29-487f-4bc4-80a4-fca163241b63")
+		)
+		(pin "1"
+			(uuid "7216cde7-f334-4965-ba04-eccda064f003")
+		)
+		(instances
+			(project "Groundstation-Module"
+				(path "/087e99fb-96ec-4703-bc17-17550c3eebcd/d7a5920b-4e9a-444a-89f0-790204a0a3db"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 77.47 77.47 0)
 		(mirror y)
@@ -2282,7 +2380,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 77.47 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2335,11 +2433,11 @@
 		(at 101.6 81.28 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "8b58f98a-f53c-4cd2-9f0f-2974d0017a25")
 		(property "Reference" "C7"
 			(at 99.314 88.646 0)
@@ -2444,7 +2542,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Global-Kicad-Library:Adafruit Solar Li-ion Charger Module"
 			(at 132.08 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2693,7 +2791,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 77.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2742,97 +2840,15 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
-		(at 27.94 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd8cca3b-fe39-414d-9401-ab2a9361d408")
-		(property "Reference" "F1"
-			(at 30.48 68.5799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.5A Fuse"
-			(at 30.48 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal"
-			(at 26.162 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fuse"
-			(at 27.94 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "809be5c9-f3c4-41ca-b22b-858d4a359759")
-		)
-		(pin "1"
-			(uuid "7b2a39bb-6eb5-4a0e-9abf-2d7c4fffce06")
-		)
-		(instances
-			(project "Groundstation-Module"
-				(path "/087e99fb-96ec-4703-bc17-17550c3eebcd/d7a5920b-4e9a-444a-89f0-790204a0a3db"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 109.22 81.28 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "d1d32485-0e47-42d8-a048-2fb53c268211")
 		(property "Reference" "C8"
 			(at 107.442 89.154 0)
@@ -2909,11 +2925,11 @@
 		(at 87.63 88.9 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "e1ccae5d-3d8e-4674-96ee-7929853abf43")
 		(property "Reference" "C5"
 			(at 85.344 96.266 0)

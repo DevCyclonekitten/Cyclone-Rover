@@ -13,5 +13,5 @@ The aim is for me to make a rover do some things i guess
 
 # Progress
 Kicad PCB's made
-[Documentation/November/28-Nov-CameraSide-PCB.png]
-[Documentation/November/28-Nov-Groundstation-PCB.png]
+![Camera PCB](Documentation/November/28-Nov-CameraSide-PCB.png)
+![Groundstation PCB](Documentation/November/28-Nov-Groundstation-PCB.png)
